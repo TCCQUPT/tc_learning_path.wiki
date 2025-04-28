@@ -3,8 +3,8 @@ Welcome to the tc_learning_path wiki!
 # 翻译任务列表
 
 ## 待翻译文件
-- [docs/zh/index.md](docs/zh/index.md)
-- [docs/zh/about.md](docs/zh/about.md)
+- [docs/zh/index.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/index.md)
+- [docs/zh/preparation.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/preparation.md)
 
 ### 翻译要求
 - 请确保翻译准确、通顺，符合中文表达习惯。
