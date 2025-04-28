@@ -3,7 +3,7 @@ Welcome to the tc_learning_path wiki!
 # 翻译任务列表
 
 ## 待翻译文件
-- [docs/zh/index.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/index.md)
+- [docs/zh/index.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/index.md) 
 - [docs/zh/intro-to-md.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/intro-to-md.md)
 - [docs/zh/introduction.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/introduction.md)
 - [docs/zh/preparation.md](https://github.com/TCCQUPT/tc_learning_path/blob/main/docs/zh/preparation.md)
